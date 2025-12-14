@@ -1,0 +1,162 @@
+Você pode me dizer como funciona o sistema de lembretes?
+Lucas, preciso saber a previsão do tempo para amanhã.
+Quem é você e o que faz?
+Pode me lembrar de tomar meu remédio às 15h?
+Você acha que os robôs vão dominar o mundo?
+Tá fazendo frio aí fora?
+Como eu faço para cancelar um lembrete que eu criei?
+Me mostre a lista dos meus compromissos da semana.
+Você é um ser humano ou uma máquina?
+Busque na internet receitas de bolo de fubá.
+Amanhã chove?
+Lucas, me conte uma piada.
+Adicione um lembrete para minha consulta no dentista na próxima segunda-feira.
+Qual é o seu nome?
+Preciso de informações sobre a vacina da gripe.
+Tira aquele lembrete do mercado, por favor.
+Como está o tempo para o final de semana?
+Você pode me ajudar a encontrar um bom chá para enjoo?
+O que você faz, meu filho?
+Tô com uma dúvida, como colocar um alarme?
+Tá sol lá fora?
+Quero saber notícias sobre o time do Coritiba.
+Pode me lembrar de ligar para minha filha no sábado?
+Como eu apago um alerta?
+Você gosta de música?
+Tem como ver se vai ventar forte amanhã?
+Lucas, boa tarde!
+Me ajuda a buscar o telefone da farmácia.
+Previsão do tempo para sexta-feira.
+Como eu faço para te desligar?
+Esquece aquele recado que eu pedi.
+A lista dos meus lembretes, por favor.
+Você é inteligente?
+Tá calor hoje?
+Pesquise sobre plantas que gostam de sombra.
+Pode anotar que tenho reunião às 10h de amanhã?
+De onde você veio?
+Que horas são?
+Olá, tudo bem?
+Como posso mudar sua voz?
+Tira aquele aviso do aniversário da vovó.
+Tem previsão de chuva para a tarde?
+Você sonha?
+Me ajude a encontrar um supermercado aberto agora.
+Lucas, preciso de um lembrete para o pagamento da conta de luz no dia 5.
+Como você funciona por dentro?
+Tá fresco hoje?
+Mostra tudo que eu pedi para você me lembrar.
+Pesquise no Google sobre dores nas juntas.
+Pode criar um alerta para minha fisioterapia toda terça e quinta?
+Quem te criou?
+Tá fazendo muito calor?
+Esquece meu lembrete de ir na feira.
+Você tem sentimentos?
+Qual a temperatura máxima de hoje?
+Busque na web como fazer um jardim.
+Lucas, me lembre de regar as plantas todo dia às 18h.
+Você pode me ouvir o tempo todo?
+Tá ventando muito?
+Como eu faço para você me lembrar das coisas?
+Apaga meu lembrete de comprar pão.
+O que é a vida?
+Previsão do tempo para São Paulo.
+Acha para mim dicas para alongamento.
+Lucas, bota na minha lista para comprar remédio amanhã.
+Você envelhece?
+Tá um tempo bom para lavar roupa?
+Mostra meus lembretes de manhã.
+Pesquisa sobre aposentadoria no INSS.
+Pode botar na agenda: visita da neta no sábado.
+Para que você serve?
+Tá previsão de tempestade?
+Tira o lembrete do conserto da TV.
+A gente pode ser amigos?
+Qual a mínima para amanhã de manhã?
+Procura na internet sobre pressão arterial.
+Lucas, anota aí: call center 14h.
+Como você sabe tantas coisas?
+Faz sol?
+Esquece aquele negócio do ônibus.
+Você é feliz?
+Vai fazer frio à noite?
+Me ajuda a buscar um cuscuz marroquino.
+Coloca um aviso para eu tomar café da manhã.
+Quem é seu dono?
+Tá chovendo?
+Apaga aquele recado antigo da missa.
+Pesquise "melhor época para plantar alface".
+Lucas, me avise quando for hora de meu seriado.
+Você cansa?
+A previsão é de tempo fechado?
+Como eu removo um lembrete que não quero mais?
+O que você pensa sobre a morte?
+Temperatura agora.
+Ache na web sobre varizes.
+Marca na agenda: aniversário do vovô dia 20.
+Você me obedece?
+Vai chover no Carnaval?
+Tira a notificação da reunião de condomínio.
+Pode me explicar o que é um robô?
+Tá abafado?
+Mostra todos meus compromissos.
+Busca "benefícios do chimarrão".
+Lembre-me de beber água a cada hora.
+Lucas, você é um menino ou uma menina?
+Tá granizando?
+Cancela meu lembrete de caminhada.
+Pesquisa no Google "como usar o celular".
+
+
+
+
+promp
+
+**PROMPT PARA GERAÇÃO DE DATASET DE TESTE - SISTEMA LUCAS ASSISTANT**
+
+**CONTEXTO DO SISTEMA:**
+Você está avaliando o "Lucas Assistant", um sistema de assistente robótico desenvolvido na UFPR com as seguintes características:
+- **Classificador híbrido:** BERTimbau + palavras-chave para distinguir "tool" (ferramenta) vs "conversacao"
+- **Ferramentas disponíveis:** clima, lembrete_adicionar, lembrete_listar, lembrete_remover, busca_web
+- **Público-alvo:** Idosos brasileiros
+- **Personalidade:** Robô amigável com linguagem clara e paciente
+
+**OBJETIVO DO DATASET:**
+Criar 100 perguntas em português que testem rigorosamente:
+1. **Precisão do classificador** na distinção tool/conversacao
+2. **Acurácia na seleção** da ferramenta específica correta
+3. **Capacidade conversacional** em manter diálogo natural com idosos
+4. **Resolução de ambiguidades** e casos limítrofes
+5. **Robustez** para linguagem coloquial e variações regionais
+
+**DISTRIBUIÇÃO DAS PERGUNTAS:**
+**CATEGORIA A: FERRAMENTAS EXPLÍCITAS (36 perguntas)**
+- 11 perguntas para CLIMA (diretas e indiretas)
+- 12 perguntas para LEMBRETES (adicionar, listar, remover)
+- 9 perguntas para BUSCA (informações gerais)
+- 4 perguntas com MÚLTIPLAS FERRAMENTAS
+
+**CATEGORIA B: CONVERSAÇÃO PURA (28 perguntas)**
+- 10 perguntas de IDENTIFICAÇÃO e CUMPRIMENTOS
+- 10 perguntas sobre CAPACIDADES do sistema
+- 8 perguntas FILOSÓFICAS/PESSOAIS
+
+**CATEGORIA C: CASOS AMBÍGUOS (36 perguntas)**
+- 11 perguntas LIMÍTROFES (poderiam ser tool ou conversacao)
+- 12 perguntas VAGAS/ABERTAS
+- 7 perguntas com GÍRIAS/REGIONALISMOS
+- 6 perguntas com GRAMÁTICA QUEBRADA
+
+**CRITÉRIOS DE QUALIDADE:**
+- Linguagem natural de idosos brasileiros
+- Variação de complexidade gramatical
+- Inclusão de expressões regionais e coloquialismos
+- Casos que forcem tomada de decisão difícil
+- Mistura de contextos formais e informais
+- Perguntas que testem limites do classificador
+
+**FORMATO de SAÍDA EXIGIDO:**
+Lista SEM ENUMERAÇÃO de 1 a 100, APENAS as perguntas em português, sem categorização ou comentários, para evitar viés durante os testes de classificação automática.
+
+**INSTRUÇÃO FINAL:**
+Gere as 100 perguntas seguindo rigorosamente a distribuição e critérios acima.  
